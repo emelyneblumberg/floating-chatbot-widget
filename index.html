@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat flottant</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Bulle message -->
+<div id="chat-message">
+Bonjour, puis-je vous aider ?
+<div class="typing">
+<span></span>
+<span></span>
+<span></span>
+</div>
+</div>
+
+<!-- Bouton rond -->
+<div id="chat-button" onclick="toggleChat()">💬</div>
+
+<!-- Fenêtre chat -->
+<div id="chat-window">
+<iframe
+src="https://www.chatbase.co/chatbot-iframe/X15EoA784N0ODe_9WEqzk"
+width="100%"
+height="100%"
+frameborder="0">
+</iframe>
+</div>
+
+<script src="js/chat.js"></script>
+
+</body>
+</html>
